@@ -1,0 +1,15 @@
+**/MDK-ARM/OTA_LED/
+**/MDK-ARM/DebugConfig/
+*.uvguix.*
+*.uvoptx
+*.bak
+*.log
+*.o
+*.d
+*.crf
+*.lnp
+*.dep
+*.map
+*.axf
+*.htm
+*.scvd
